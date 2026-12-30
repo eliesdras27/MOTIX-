@@ -1,0 +1,201 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Politique de confidentialité — MOTIX</title>
+  <meta name="theme-color" content="#0426F5" />
+  <style>
+    :root {
+      --bg: #EDF1FF;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --blue: #0426F5;
+      --blue-dark: #01138A;
+      --gold: #FFC40C;
+      --border: #DBEAFE;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #060C24;
+        --card: #0F1B46;
+        --text: #F1F5F9;
+        --muted: #BFDBFE;
+        --blue: #FFC40C;
+        --blue-dark: #0426F5;
+        --border: #213682;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 0 0 3rem;
+    }
+
+    header {
+      background: linear-gradient(to right, #01138A, #0426F5, #2B4EFF);
+      border-bottom: 3px solid #FFC40C;
+      padding: calc(1rem + env(safe-area-inset-top, 0px)) 1rem 1rem;
+      text-align: center;
+      color: #FFFFFF;
+    }
+
+    .brand {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #FFC40C;
+      margin: 0;
+    }
+
+    .sub {
+      margin: 0.25rem 0 0;
+      font-size: 0.9rem;
+      opacity: 0.92;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 1.5rem auto 0;
+      padding: 0 1rem;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      box-shadow: 0 10px 26px rgba(4, 38, 245, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.5rem;
+      color: var(--blue);
+    }
+
+    .date {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 1.25rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      margin: 1.4rem 0 0.45rem;
+      color: var(--blue);
+    }
+
+    p, li {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.4rem 0 0;
+    }
+
+    li { margin-bottom: 0.35rem; }
+
+    .notice {
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 1rem;
+      background: rgba(255, 196, 12, 0.16);
+      border: 1px solid #FFC40C;
+      font-size: 0.9rem;
+    }
+
+    .notice a {
+      color: inherit;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.35rem;
+      border-radius: 1rem;
+      background: linear-gradient(180deg, #FFD954 0%, #FFC40C 100%);
+      color: #01138A;
+      font-weight: 800;
+      text-decoration: none;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 4px 0 #CC9100;
+    }
+
+    .btn-back:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #CC9100;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand">MOTIX</p>
+    <p class="sub">Le Petit Bac</p>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>Politique de confidentialité</h1>
+      <p class="date">Dernière mise à jour : 30 décembre 2026</p>
+
+      <p>
+        L’application <strong>MOTIX — Le Petit Bac</strong> respecte la vie privée de tous les utilisateurs.
+        Le jeu fonctionne entièrement en local sur votre appareil, sans création de compte et sans serveur externe.
+      </p>
+
+      <h2>1. Données collectées</h2>
+      <p>
+        <strong>Aucune donnée personnelle n’est collectée, vendue, louée ou transmise à des tiers.</strong>
+        Nous n’utilisons aucun traceur publicitaire, aucun cookie de suivi et aucun outil d’analyse externe.
+      </p>
+
+      <h2>2. Stockage local sur votre appareil</h2>
+      <p>
+        Pour améliorer votre confort de jeu, les éléments suivants sont enregistrés <strong>exclusivement sur votre téléphone ou navigateur</strong> (<code>localStorage</code>) :
+      </p>
+      <ul>
+        <li>Les prénoms ou pseudonymes des joueurs saisis pour la partie ;</li>
+        <li>Vos préférences (mode de jeu, durée, nombre de manches, catégories actives, thème clair/sombre, son, musique et volume) ;</li>
+        <li>Votre meilleur score personnel en mode Solo.</li>
+      </ul>
+
+      <h2>3. Suppression des données</h2>
+      <p>
+        Vous pouvez effacer à tout moment l’ensemble de ces données locales en supprimant les données de l’application dans les réglages de votre appareil (ou en effaçant les données du site dans votre navigateur), ou simplement en désinstallant l’application.
+      </p>
+
+      <h2>4. Services tiers et mode hors-ligne</h2>
+      <p>
+        Si vous êtes connecté à Internet, l’application web peut charger optionnellement des polices d’écriture depuis Google Fonts. En mode hors-ligne, des polices système intégrées sont utilisées automatiquement.
+      </p>
+
+      <h2>5. Protection des enfants</h2>
+      <p>
+        MOTIX est un jeu familial éducatif adapté à tous les âges et ne demande aucune information sensible aux mineurs.
+      </p>
+
+      <h2>6. Contact</h2>
+      <div class="notice">
+        Pour toute question relative à cette politique de confidentialité, vous pouvez écrire à :
+        <a href="mailto:Eliesdras69@gmail.com">Eliesdras69@gmail.com</a>
+      </div>
+
+      <a href="./index.html" class="btn-back">← Retour au jeu</a>
+    </article>
+  </main>
+</body>
+</html>
+```
